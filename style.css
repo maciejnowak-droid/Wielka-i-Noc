@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap');
+
+html {
+    body {
+        font-family: "Merriweather", serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        margin: 30 0 0 0;
+        padding: 0;
+        background-color: #1bb955;
+        color: #1bb955;
+        text-align: center;
+        min-height: 100vh;
+        font-size: 20px;
+    }
+    header, nav, main, footer {
+        display: flex;
+        justify-content: center;
+        justify-content: space-evenly;
+        align-items: center;
+        border-style: solid;
+        border-color: black;
+        background-color: #aeffff;
+        border-width: 2px;
+        width: 98%;
+        margin: 0 auto 0 auto;
+        a {
+            text-decoration: none;
+            color: #1bb955;
+            margin: 5px 0 5px 0;
+        }
+        a:hover {
+            background-color: #1bb955;
+            color: black;
+            border-style: solid;
+            border-radius: 5px;
+            border-width: 1px;
+        }
+        h1 {
+            font-family: "Playwrite NO", cursive;
+            font-optical-sizing: auto;
+            font-weight: bold;
+            font-style: normal;
+        }
+        h4 {
+            margin: 0;
+        }
+    }
+    nav, main, footer {
+        border-top: none;            
+    }
+    main {
+        height: 100%;
+        align-items: start;
+        .INDEX_TEXT {
+            display: block;
+            margin: 0 20 0 20;
+            width: 95%;
+            height: auto;
+            p {
+                text-align: justify;
+            }
+            img {
+                width: 30%;
+                border-style: solid;
+                border-color: black;
+                border-radius: 10px;
+                border-width: 1px;
+            }
+        }
+        .HISTORIA_TEKST {
+            p {
+                text-align: justify;
+                padding: 0 15px 0 15px;
+            }
+            img {
+                height: 200px;
+                width: auto;
+                margin: 0 20px 0 20px;
+                border-style: solid;
+                border-color: black;
+                border-radius: 10px;
+                border-width: 1px;
+            }
+        }
+        .GALERY {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0 20px 0;
+            img, .POW {
+                width: 20%;
+                height: auto;
+                border-style: solid;
+                border-color: black;
+                border-radius: 10px;
+                border-width: 1px;
+                font-size: 18px;
+            }
+        }
+        }
+        .KONKURS_MAIN {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+            div {
+                flex: 1;
+            }
+            .KONKURS_TEKST {
+                font-family: "Merriweather", serif;
+                display: block;
+                width: 100%;
+            }
+            .MIEJSCA {
+                display: flex;
+                gap: 40px;
+                h1 {
+                    font-family: "Merriweather", serif;
+                }
+                img {
+                    width: 40%;
+                    height: auto;
+                    border-radius: 10px;
+                }
+                .M_1, .M_2, .M_3 {
+                    border-style: solid;
+                    border-color: black;
+                    border-width: 1px;
+                    border-radius: 10px;
+                }
+            }
+            .CONGRATS {
+                h1 {
+                    padding: 0 0 0 50px;
+                }
+            }
+        }
+        .KONTAKT_TAB {
+            width: 50%;
+            border-style: solid;
+            border-color: black;
+            border-width: 1px;
+            border-radius: 10px;
+            margin: 50px 30px 50px 30px;
+            .KONTAKT {
+                display: flex;
+                flex-direction: column;
+                input, button {
+                    background: none;
+                    color: #1bb955;
+                    padding: 30px 50px 30px 50px;
+                    border-width: 1px;
+                    border-radius: 5px;
+                    margin: 30px;
+                }
+                button {
+                    background-color:#1bb955;
+                    color: black;
+                }
+                button:hover {
+                    opacity: 0.9;
+                    box-shadow: 5px 5px 5px black;
+                }
+            }
+        }
+        .KONTAKT_Z_NAMI {
+            margin: 0 30px 0 30px;
+            width: 50%;
+            border-style: solid;
+            border-color: black;
+            border-width: 1px;
+            border-radius: 10px;
+            margin: 50px 0 50px 0;
+            h2 {
+                font-weight: bold;
+            }
+        }
+    }
+
+
+@media (max-width: 1100px) {
+    .KONKURS_MAIN {
+        .MIEJSCA {
+            flex-direction: column;
+            margin: 0 40px 0 40px;
+        }
+    }
+    .KONTAKT_MAIN {
+        display: flex;
+        flex-direction: column;
+        .KONTAKT_TAB, .KONTAKT_Z_NAMI {
+            margin-left: auto;
+            margin-right: auto;
+        }
+    }
+}
